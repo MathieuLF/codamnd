@@ -7,11 +7,11 @@ license = "MIT"
 dependencies = ["pdfplumber>=0.11.10,<0.12", "PyYAML>=6.0.3,<7"]
 
 [project.optional-dependencies]
-build = ["packaging==26.3"]
-dev = ["ruff==0.16.10", "mypy==2.4.0"]
+build = ["packaging==26.4"]
+dev = ["ruff==0.17.6", "mypy==2.4.1"]
 
 [build-system]
-requires = ["setuptools==84.1.0"]
+requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project.scripts]
